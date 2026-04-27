@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eastern Hills Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Eastern Hills Hotel</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Luxury and Comfort in Every Stay</h2>
+      <p>Experience world-class hospitality at Eastern Hills Hotel.</p>
+      <a href="#booking" class="btn">Book Now</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>Eastern Hills Hotel offers elegant rooms, premium services, and unforgettable hospitality for business and leisure travelers.</p>
+  </section>
+
+  <!-- Rooms -->
+  <section class="rooms" id="rooms">
+    <h2>Our Rooms</h2>
+    <div class="room-container">
+      <div class="room-card">
+        <h3>Standard Room</h3>
+        <p>₦25,000 / night</p>
+        <button onclick="scrollToBooking()">Book Now</button>
+      </div>
+      <div class="room-card">
+        <h3>Deluxe Room</h3>
+        <p>₦40,000 / night</p>
+        <button onclick="scrollToBooking()">Book Now</button>
+      </div>
+      <div class="room-card">
+        <h3>Executive Suite</h3>
+        <p>₦65,000 / night</p>
+        <button onclick="scrollToBooking()">Book Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section class="booking" id="booking">
+    <h2>Book a Room</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="date" required>
+      <input type="date" required>
+      <select required>
+        <option value="">Select Room Type</option>
+        <option>Standard Room</option>
+        <option>Deluxe Room</option>
+        <option>Executive Suite</option>
+      </select>
+      <button type="submit">Reserve Now</button>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/2348012345678" class="whatsapp" target="_blank">WhatsApp</a>
+
+  <script src="script.js"></script>
+  <section class="gallery" id="gallery">
+  <h2>Hotel Gallery</h2>
+  <div class="gallery-container">
+    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" alt="Hotel Lobby">
+    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" alt="Hotel Room">
+    <img src="https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8" alt="Hotel Pool">
+  </div>
+</section><section class="testimonials" id="testimonials">
+  <h2>What Our Guests Say</h2>
+
+  <div class="testimonial-slider">
+    <div class="testimonial active">
+      <p>"Amazing experience! The rooms were spotless and luxurious."</p>
+      <h4>- John D.</h4>
+    </div>
+
+    <div class="testimonial">
+      <p>"Excellent service and very comfortable rooms. Highly recommended."</p>
+      <h4>- Sarah M.</h4>
+    </div>
+
+    <div class="testimonial">
+      <p>"A perfect place to stay. Booking was easy and staff were friendly."</p>
+      <h4>- Michael A.</h4>
+    </div>
+  </div>
+</section>
+</body>
+</html>
